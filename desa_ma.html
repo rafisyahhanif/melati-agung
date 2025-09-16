@@ -1,0 +1,1686 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Desa Melati Agung</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+            rel="stylesheet"
+        />
+        <style>
+            .hero-bg {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            }
+            .card-hover {
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            }
+            .navbar-scroll {
+                backdrop-filter: blur(10px);
+                background-color: rgba(255, 255, 255, 0.95);
+            }
+            .page-content {
+                opacity: 1;
+                transition: opacity 0.3s ease-in-out;
+            }
+            .page-content.hidden {
+                display: none;
+            }
+            .page-content.fade-out {
+                opacity: 0;
+            }
+            .article-content {
+                line-height: 1.8;
+            }
+            .article-content p {
+                margin-bottom: 1rem;
+            }
+            .article-content h3 {
+                font-size: 1.25rem;
+                font-weight: 600;
+                margin: 1.5rem 0 1rem 0;
+                color: #374151;
+            }
+        </style>
+    </head>
+    <body class="font-sans">
+        <!-- Navigation -->
+        <nav
+            id="navbar"
+            class="fixed w-full z-50 transition-all duration-300 bg-white shadow-lg"
+        >
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-14 sm:h-16">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 flex items-center">
+                            <!-- Logo Desa Melati Agung -->
+                            <!-- Logo Desa Melati Agung -->
+                            <div class="w-8 h-8 sm:w-10 sm:h-10 mr-2 sm:mr-3">
+                                <img
+                                    src="media/logo pemkab okut putih.png"
+                                    alt="Logo Desa Melati Agung"
+                                    class="w-full h-full object-contain"
+                                />
+                            </div>
+                            <span
+                                class="font-bold text-lg sm:text-xl text-gray-800"
+                            ></span>
+
+                            <span
+                                class="font-bold text-lg sm:text-xl text-gray-800"
+                            >
+                                Desa Melati Agung</span
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Desktop Menu -->
+                    <div class="hidden md:block">
+                        <div class="ml-10 flex items-baseline space-x-4">
+                            <a
+                                href="#home"
+                                class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-sm font-medium transition-colors"
+                                >Home</a
+                            >
+                            <a
+                                href="#profil"
+                                class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-sm font-medium transition-colors"
+                                >Profil Desa</a
+                            >
+                            <a
+                                href="#berita"
+                                class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-sm font-medium transition-colors"
+                                >Berita</a
+                            >
+                            <a
+                                href="#umkm"
+                                class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-sm font-medium transition-colors"
+                                >UMKM</a
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <div class="md:hidden">
+                        <button
+                            id="mobile-menu-btn"
+                            class="text-gray-700 hover:text-green-600 focus:outline-none"
+                        >
+                            <i class="fas fa-bars text-xl"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="md:hidden hidden bg-white border-t">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                    <a
+                        href="#home"
+                        class="mobile-nav-link block text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium"
+                        >Home</a
+                    >
+                    <a
+                        href="#profil"
+                        class="mobile-nav-link block text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium"
+                        >Profil Desa</a
+                    >
+                    <a
+                        href="#berita"
+                        class="mobile-nav-link block text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium"
+                        >Berita</a
+                    >
+                    <a
+                        href="#umkm"
+                        class="mobile-nav-link block text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium"
+                        >UMKM</a
+                    >
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section
+            id="home"
+            class="relative min-h-screen flex items-center justify-center text-white overflow-hidden"
+        >
+            <!-- Village Background Photo (SVG) -->
+            <!-- Village Background Photo -->
+<div class="absolute inset-0 z-0">
+    <img 
+        src="media/dashboard.jpg" 
+        alt="Background Desa" 
+        class="w-full h-full object-cover"
+    />
+</div>
+
+
+            <!-- Enhanced gradient overlay for better text readability -->
+            <div
+                class="absolute inset-0 bg-gradient-to-b from-black/30 via-black/40 to-black/50 z-10"
+            ></div>
+
+            <!-- Main Hero Content -->
+            <div class="relative z-20 w-full">
+                <!-- Hero Text Section -->
+                <div
+                    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-16 sm:pt-20 lg:pt-24"
+                >
+                    <div class="max-w-4xl mx-auto">
+                        <h1
+                            class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-4 sm:mb-6 leading-tight drop-shadow-lg"
+                        >
+                            Selamat Datang di
+                            <br />
+                            <span class="text-green-300"
+                                >Desa Melati Agung</span
+                            >
+                        </h1>
+                        <p
+                            class="text-lg sm:text-xl md:text-2xl lg:text-3xl mb-8 sm:mb-10 max-w-4xl mx-auto leading-relaxed drop-shadow-md font-light"
+                        >
+                        Desa yang maju serta penduduk yang sejahtera 
+                        </p>
+
+                        <!-- CTA Buttons -->
+                        <div
+                            class="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center mb-12 sm:mb-16 max-w-md sm:max-w-none mx-auto"
+                        >
+                            <button
+                                onclick="navigateToSection('profil')"
+                                class="group bg-white text-green-700 px-8 sm:px-10 py-4 sm:py-5 rounded-full font-semibold text-base sm:text-lg hover:bg-green-50 hover:shadow-xl transition-all duration-300 transform hover:scale-105 w-full sm:w-auto shadow-lg"
+                            >
+                                <span class="flex items-center justify-center">
+                                    <i
+                                        class="fas fa-compass mr-2 group-hover:rotate-12 transition-transform duration-300"
+                                    ></i>
+                                    Jelajahi Desa
+                                </span>
+                            </button>
+                            <button
+                                onclick="navigateToSection('umkm')"
+                                class="group border-2 border-white text-white px-8 sm:px-10 py-4 sm:py-5 rounded-full font-semibold text-base sm:text-lg hover:bg-white hover:text-green-700 transition-all duration-300 transform hover:scale-105 w-full sm:w-auto backdrop-blur-sm"
+                            >
+                                <span class="flex items-center justify-center">
+                                    <i
+                                        class="fas fa-store mr-2 group-hover:bounce transition-transform duration-300"
+                                    ></i>
+                                    Lihat UMKM
+                                </span>
+                            </button>
+                        </div>
+
+                        <!-- Quick Stats -->
+                        <div
+                            class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 max-w-4xl mx-auto mb-12 sm:mb-16"
+                        >
+                            <div
+                                class="bg-white/10 backdrop-blur-sm rounded-xl p-4 sm:p-6 text-center border border-white/20 hover:bg-white/20 transition-all duration-300"
+                            >
+                                <div
+                                    class="text-2xl sm:text-3xl font-bold text-green-300 mb-1"
+                                >
+                                    1586
+                                </div>
+                                <div class="text-xs sm:text-sm text-white/90">
+                                    Penduduk
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white/10 backdrop-blur-sm rounded-xl p-4 sm:p-6 text-center border border-white/20 hover:bg-white/20 transition-all duration-300"
+                            >
+                                <div
+                                    class="text-2xl sm:text-3xl font-bold text-blue-300 mb-1"
+                                >
+                                    22
+                                </div>
+                                <div class="text-xs sm:text-sm text-white/90">
+                                    UMKM
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white/10 backdrop-blur-sm rounded-xl p-4 sm:p-6 text-center border border-white/20 hover:bg-white/20 transition-all duration-300"
+                            >
+                                <div
+                                    class="text-2xl sm:text-3xl font-bold text-yellow-300 mb-1"
+                                >
+                                    13
+                                </div>
+                                <div class="text-xs sm:text-sm text-white/90">
+                                    Km²
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white/10 backdrop-blur-sm rounded-xl p-4 sm:p-6 text-center border border-white/20 hover:bg-white/20 transition-all duration-300"
+                            >
+                                <div
+                                    class="text-2xl sm:text-3xl font-bold text-purple-300 mb-1"
+                                >
+                                    11
+                                </div>
+                                <div class="text-xs sm:text-sm text-white/90">
+                                    Fasilitas 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Galeri Foto Desa -->
+                <!-- Galeri Foto Desa -->
+                <div class="mt-16 sm:mt-20">
+                    <div class="text-center mb-8 sm:mb-12">
+                        <h3
+                            class="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 drop-shadow-lg"
+                        >
+                            Keindahan Desa Melati Agung
+                        </h3>
+                        <p
+                            class="text-base sm:text-lg text-white/90 max-w-2xl mx-auto drop-shadow-md"
+                        >
+                            Jelajahi pesona dan keindahan alam Desa Melati Agung
+                            melalui galeri foto
+                        </p>
+                    </div>
+                    <div class="relative max-w-5xl mx-auto">
+                        <div
+                            class="photo-slider overflow-hidden rounded-2xl sm:rounded-3xl shadow-2xl border-4 border-white/20 backdrop-blur-sm"
+                        >
+                            <div
+                                class="photo-container flex transition-transform duration-1000 ease-in-out"
+                            >
+                                <!-- Foto 1 - Sawah -->
+                                <div
+                                    class="photo-slide min-w-full h-64 sm:h-80 flex items-center justify-center relative overflow-hidden"
+                                >
+                                    <img
+                                        src="media/pemandangan sawah1.jpg"
+                                        alt="Hamparan Sawah Hijau"
+                                        class="absolute inset-0 w-full h-full object-cover"
+                                    />
+                                    <div
+                                        class="absolute inset-0 bg-black bg-opacity-30"
+                                    ></div>
+                                    <div
+                                        class="relative z-10 text-center px-4 text-white"
+                                    >
+                                        <h4
+                                            class="text-xl sm:text-2xl font-bold mb-2"
+                                        >
+                                            Hamparan Sawah Hijau
+                                        </h4>
+                                        <p
+                                            class="text-base sm:text-lg opacity-90"
+                                        >
+                                            Persawahan yang subur membentang
+                                            luas
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Foto 2 - Balai Desa -->
+                                <div
+                                    class="photo-slide min-w-full h-64 sm:h-80 flex items-center justify-center relative overflow-hidden"
+                                >
+                                    <img
+                                        src="media/foto lapangan .jpg"
+                                        alt="Lapangan"
+                                        class="absolute inset-0 w-full h-full object-cover"
+                                    />
+                                    <div
+                                        class="absolute inset-0 bg-black bg-opacity-30"
+                                    ></div>
+                                    <div
+                                        class="relative z-10 text-center px-4 text-white"
+                                    >
+                                        <h4
+                                            class="text-xl sm:text-2xl font-bold mb-2"
+                                        >
+                                            Lapangan Utama Desa Melati Agung
+                                        </h4>
+                                        <p
+                                            class="text-base sm:text-lg opacity-90"
+                                        >
+                                            Pusat kegiatan
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Foto 3 - Pasar Tradisional -->
+                                <div
+                                    class="photo-slide min-w-full h-64 sm:h-80 flex items-center justify-center relative overflow-hidden"
+                                >
+                                    <img
+                                        src="media/foto pasar.jpg"
+                                        alt="Pasar Tradisional"
+                                        class="absolute inset-0 w-full h-full object-cover"
+                                    />
+                                    <div
+                                        class="absolute inset-0 bg-black bg-opacity-30"
+                                    ></div>
+                                    <div
+                                        class="relative z-10 text-center px-4 text-white"
+                                    >
+                                        <h4
+                                            class="text-xl sm:text-2xl font-bold mb-2"
+                                        >
+                                            Pasar Tradisional
+                                        </h4>
+                                        <p
+                                            class="text-base sm:text-lg opacity-90"
+                                        >
+                                            Pusat ekonomi dan perdagangan desa
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Foto 4 - Masjid -->
+                                <div
+                                    class="photo-slide min-w-full h-64 sm:h-80 flex items-center justify-center relative overflow-hidden"
+                                >
+                                    <img
+                                        src="media/foto masjid.jpg"
+                                        alt="Masjid Baiturrohim"
+                                        class="absolute inset-0 w-full h-full object-cover"
+                                    />
+                                    <div
+                                        class="absolute inset-0 bg-black bg-opacity-30"
+                                    ></div>
+                                    <div
+                                        class="relative z-10 text-center px-4 text-white"
+                                    >
+                                        <h4
+                                            class="text-xl sm:text-2xl font-bold mb-2"
+                                        >
+                                            Masjid Baiturrohim
+                                        </h4>
+                                        <p
+                                            class="text-base sm:text-lg opacity-90"
+                                        >
+                                            Pusat kegiatan keagamaan masyarakat
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Foto 5 - Kebun Melati -->
+                                <div
+                                    class="photo-slide min-w-full h-64 sm:h-80 flex items-center justify-center relative overflow-hidden"
+                                >
+                                    <img
+                                        src="media/foto jembatan.jpg"
+                                        alt="jembatan"
+                                        class="absolute inset-0 w-full h-full object-cover"
+                                    />
+                                    <div
+                                        class="absolute inset-0 bg-black bg-opacity-30"
+                                    ></div>
+                                    <div
+                                        class="relative z-10 text-center px-4 text-white"
+                                    >
+                                        <h4
+                                            class="text-xl sm:text-2xl font-bold mb-2"
+                                        >
+                                            Jembatan
+                                        </h4>
+                                        <p
+                                            class="text-base sm:text-lg opacity-90"
+                                        >
+                                         jembatan yang jadi icon desa melati agung
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Navigation Dots -->
+                        <div
+                            class="flex justify-center mt-6 sm:mt-8 space-x-3 sm:space-x-4"
+                        >
+                            <button
+                                class="photo-dot w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-white/50 hover:bg-white hover:scale-125 transition-all duration-300 shadow-lg backdrop-blur-sm border border-white/30"
+                                data-slide="0"
+                            ></button>
+                            <button
+                                class="photo-dot w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-white/50 hover:bg-white hover:scale-125 transition-all duration-300 shadow-lg backdrop-blur-sm border border-white/30"
+                                data-slide="1"
+                            ></button>
+                            <button
+                                class="photo-dot w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-white/50 hover:bg-white hover:scale-125 transition-all duration-300 shadow-lg backdrop-blur-sm border border-white/30"
+                                data-slide="2"
+                            ></button>
+                            <button
+                                class="photo-dot w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-white/50 hover:bg-white hover:scale-125 transition-all duration-300 shadow-lg backdrop-blur-sm border border-white/30"
+                                data-slide="3"
+                            ></button>
+                            <button
+                                class="photo-dot w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-white/50 hover:bg-white hover:scale-125 transition-all duration-300 shadow-lg backdrop-blur-sm border border-white/30"
+                                data-slide="4"
+                            ></button>
+                        </div>
+
+                        <!-- Navigation Arrows -->
+                        <button
+                            class="photo-prev absolute left-3 sm:left-6 top-1/2 transform -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white p-3 sm:p-4 rounded-full transition-all duration-300 backdrop-blur-sm border border-white/30 hover:scale-110 shadow-xl"
+                        >
+                            <i
+                                class="fas fa-chevron-left text-base sm:text-lg"
+                            ></i>
+                        </button>
+                        <button
+                            class="photo-next absolute right-3 sm:right-6 top-1/2 transform -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white p-3 sm:p-4 rounded-full transition-all duration-300 backdrop-blur-sm border border-white/30 hover:scale-110 shadow-xl"
+                        >
+                            <i
+                                class="fas fa-chevron-right text-base sm:text-lg"
+                            ></i>
+                        </button>
+
+                        <!-- Progress Bar -->
+                        <div
+                            class="absolute bottom-0 left-0 right-0 h-1 bg-white/20"
+                        >
+                            <div
+                                class="h-full bg-gradient-to-r from-green-400 to-blue-400 transition-all duration-1000 ease-in-out"
+                                style="width: 20%"
+                                id="gallery-progress"
+                            ></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profil Desa Section -->
+        <section id="profil" class="py-12 sm:py-16 lg:py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12 sm:mb-16">
+                    <h2
+                        class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 mb-3 sm:mb-4"
+                    >
+                        Profil Desa Melati Agung
+                    </h2>
+                    <p
+                        class="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto"
+                    >
+                        Mengenal lebih dekat tentang sejarah, visi misi, dan
+                        potensi Desa Melati Agung
+                    </p>
+                </div>
+
+                <div
+                    class="grid md:grid-cols-2 gap-8 sm:gap-12 items-center mb-12 sm:mb-16"
+                >
+                    <div>
+                        <h3
+                            class="text-xl sm:text-2xl font-bold text-gray-800 mb-4 sm:mb-6"
+                        >
+                            Tentang Desa Kami
+                        </h3>
+                        <p class="text-gray-600 mb-4 text-sm sm:text-base">
+                            Desa Melati Agung terbentuk pada tahun 2009 sebagai hasil pemekaran dari Desa Karang Melati yang memiliki wilayah dan penduduk terlalu besar sehingga menyulitkan pelayanan dan pemerataan pembangunan. Setelah melalui musyawarah yang dipimpin tokoh masyarakat Bapak Najir, disepakati nama "Melati Agung" yang diambil dari kata "Melati" (penggalan nama desa induk) dan "Agung" (harapan akan kemajuan desa). Bapak Elwani ditunjuk sebagai Penjabat Kepala Desa bersama pembentukan BPD dan lembaga RT.
+                        </p>
+                        <p class="text-gray-600 mb-6 text-sm sm:text-base">
+                            Desa Melati Agung resmi menjadi desa definitif berdasarkan Peraturan Daerah Kabupaten OKU Timur Nomor 2 Tahun 2009 di bawah kepemimpinan Bupati H. Herman Deru dan Wakil Bupati KH. Kholid Mawardi.
+                        </p>
+
+                        <div class="grid grid-cols-2 gap-3 sm:gap-4">
+                            <div
+                                class="bg-white p-3 sm:p-4 rounded-lg shadow-md"
+                            >
+                                <div
+                                    class="text-xl sm:text-2xl font-bold text-green-600"
+                                >
+                                    1.586
+                                </div>
+                                <div class="text-xs sm:text-sm text-gray-600">
+                                    Jiwa Penduduk
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-3 sm:p-4 rounded-lg shadow-md"
+                            >
+                                <div
+                                    class="text-xl sm:text-2xl font-bold text-blue-600"
+                                >
+                                    13
+                                </div>
+                                <div class="text-xs sm:text-sm text-gray-600">
+                                    Km² Luas Wilayah
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 sm:p-8 rounded-xl shadow-lg">
+                        <h4
+                            class="text-lg sm:text-xl font-bold text-gray-800 mb-4"
+                        >
+                            Visi & Misi
+                        </h4>
+                        <div class="mb-6">
+                            <h5
+                                class="font-semibold text-gray-700 mb-2 text-sm sm:text-base"
+                            >
+                                Visi:
+                            </h5>
+                            <p class="text-gray-600 text-sm sm:text-base">
+                                "Menuju Desa Melati Agung Yang Elok, Mandiri, Aman dan sejahtera"
+                            </p>
+                        </div>
+                        <div>
+                            <h5
+                                class="font-semibold text-gray-700 mb-2 text-sm sm:text-base"
+                            >
+                                Misi:
+                            </h5>
+                            <ul
+                                class="text-gray-600 space-y-1 text-sm sm:text-base"
+                            >
+                                <li>• Meningkatkan penyelenggaraan pemerintahan desa yang berdasarkan kepadada kepentingan umum, transparan, akuntabel, partisipatif, efektif dan efesien agar terciptanya pelayanan publik yang berkualitas baik</li>
+                                <li>• Meningkatkan kualitas pembangunan fisik dan non-fisik secara terencana, menyeluruh, dan berkelanjutan</li>
+                                <li>• Menumbuhkembangkan Badan Usaha Milik Desa (BUMDes) sebagai pilar ekonomi desa yang bertindak sebagai sumber pendapatan Asli Desa (PADes) menuju kemandirian desa dengan memaksimalkan potensi seperti pertanian, perkebunan, peternakan, perikanan, perdagangan dan jasa</li>
+                                <li>• Memastikan Pemerintah Desa hadir dalam dukungan peningkatan kualitas pendidikan formal dan informal demi peningkatan kualitas Sumber Daya Manusia (SDM) yang Cerdas dan berakhlak</li>
+                                <li>• Memastikan Pemerintah Desa hadir dalam upaya peningkatan kualitas kesehatan masyarakat, peningkatan fasilitas poskesdes maupun kegiatan posyandu, dan memaksimalkan penyaluran jaringan air bersih</li>
+                                <li>• Memastikan Pemerintah Desa mendukung terselenggaranya kegiatan keagamaan dan adat/kebudayaan sehingga terciptanya masyarakat yang memiliki akhlak dan berbudi luhur</li>
+                                <li>• Memastikan Pemerintah Desa mendukung terselenggaranya kegiatan kepemudaan (karang taruna) dan olahraga</li>
+                                <li>• Meningkatkan nilai gotong royong dalam masyarakat sehingga terciptanya lingkungan masyarakat yang bersih, elok dan rapi</li>
+                                <li>• Menciptakan keamanan dan ketertiban desa yang kondusif di lingkungan pemukiman maupun perkebunan/persawahan</li>
+                                <li>• Memaksimalkan peran TP-PKK (Tim Penggerak Pembinaan Kesejahteraan Keluarga) Desa Melati Agung sebagai wadah pemberdayaan perempuan dalam partisipasi pembangunan desa</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Perangkat Desa -->
+                <div class="mb-12 sm:mb-16">
+                    <h3
+                        class="text-xl sm:text-2xl font-bold text-gray-800 mb-6 sm:mb-8 text-center"
+                    >
+                        Perangkat Desa
+                    </h3>
+                    <div
+                        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6"
+                    >
+                      <div class="bg-white p-4 sm:p-6 rounded-xl shadow-lg card-hover text-center">
+    <div class="w-20 h-20 mx-auto mb-4 relative">
+        <!-- Foto Perangkat Desa -->
+        <img 
+            src="media/pas foto kades najir.png" 
+            alt="Kepala Desa" 
+            class="w-full h-full object-cover rounded-full border-4 border-blue-100"
+        />
+    </div>
+    <h4 class="text-lg font-semibold text-gray-800 mb-1">Najir</h4>
+    <p class="text-blue-600 font-medium mb-2">Kepala Desa</p>
+    <p class="text-sm text-gray-600">
+        Memimpin dan mengkoordinasikan seluruh kegiatan pemerintahan desa
+    </p>
+</div>
+
+
+<div class="bg-white p-4 sm:p-6 rounded-xl shadow-lg card-hover text-center">
+    <div class="w-20 h-20 mx-auto mb-4 relative">
+        <!-- Foto Perangkat Desa -->
+        <img 
+            src="media/pasfoto Leonard wijaya .jpg" 
+            alt="Sekretaris Desa" 
+            class="w-full h-full object-cover rounded-full border-4 border-blue-100"
+        />
+    </div>
+    <h4 class="text-lg font-semibold text-gray-800 mb-1">Leonard Wijaya,S.IP</h4>
+    <Sekretaris class="text-blue-600 font-medium mb-2">Sekretaris Desa</p>
+    <p class="text-sm text-gray-600">
+        Menjalankan administrasi umum (surat-menyurat, arsip, kepegawaian), menyiapkan rapat dan kebijakan desa, mengoordinasikan perangkat desa, memberikan pelayanan kepada masyarakat, dan membantu kepala desa dalam menjalankan pemerintahan desa.
+    </p>
+</div>
+
+                     <div class="bg-white p-4 sm:p-6 rounded-xl shadow-lg card-hover text-center">
+    <div class="w-20 h-20 mx-auto mb-4 relative">
+        <!-- Foto Perangkat Desa -->
+        <img 
+            src="media/pas foto kaur ahmad saipulloh.jpeg"  
+            class="w-full h-full object-cover rounded-full border-4 border-blue-100"
+        />
+    </div>
+    <h4 class="text-lg font-semibold text-gray-800 mb-1">Ahmad Saipulloh</h4>
+    <p class="text-blue-600 font-medium mb-2">KAUR Umum dan Perencanaan</p>
+    <p class="text-sm text-gray-600">
+        pelaksanaan administrasi umum dan ketatausahaan seperti surat-menyurat, kearsipan, aset, perjalanan dinas, dan pelayanan umum.
+    </p>
+</div>
+                      <div class="bg-white p-4 sm:p-6 rounded-xl shadow-lg card-hover text-center">
+    <div class="w-20 h-20 mx-auto mb-4 relative">
+        <!-- Foto Perangkat Desa -->
+        <img 
+            src="media/pas foto kaur dodi dores.jpeg"
+            class="w-full h-full object-cover rounded-full border-4 border-blue-100"
+        />
+    </div>
+    <h4 class="text-lg font-semibold text-gray-800 mb-1">Dodi Dores</h4>
+    <p class="text-blue-600 font-medium mb-2">KAUR Keuangan</p>
+    <p class="text-sm text-gray-600">
+        mengelola dan menatausahakan keuangan desa secara transparan dan akuntabel, mulai dari penyusunan anggaran (APBDes), pencatatan pendapatan dan pengeluaran, memproses dan membayarkan penghasilan perangkat desa, hingga menyusun laporan keuangan dan pertanggungjawaban keuangan desa (LPJ) sesuai peraturan yang berlaku
+    </p>
+</div>
+
+                    </div>
+
+                    <!-- View More Button -->
+                    <div class="text-center mt-8">
+                        <button
+                            onclick="navigateToSection('perangkat-lengkap')"
+                            class="bg-blue-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-blue-700 transition-colors"
+                        >
+                            Lihat Selengkapnya
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Fasilitas Desa -->
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div
+                        class="bg-white p-6 rounded-xl shadow-lg card-hover text-center"
+                    >
+                        <div
+                            class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4"
+                        >
+                            <i
+                                class="fas fa-school text-green-600 text-2xl"
+                            ></i>
+                        </div>
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">
+                            Pendidikan
+                        </h4>
+                        <p class="text-gray-600">
+                            1 SMA dan 1 PAUD melayani kebutuhan pendidikan
+                            masyarakat
+                        </p>
+                    </div>
+
+                    <div
+                        class="bg-white p-6 rounded-xl shadow-lg card-hover text-center"
+                    >
+                        <div
+                            class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4"
+                        >
+                            <i
+                                class="fas fa-hospital text-blue-600 text-2xl"
+                            ></i>
+                        </div>
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">
+                            Kesehatan
+                        </h4>
+                        <p class="text-gray-600">
+                            1 Poskesdes siap melayani kesehatan warga desa
+                        </p>
+                    </div>
+
+                    <div
+                        class="bg-white p-6 rounded-xl shadow-lg card-hover text-center"
+                    >
+                        <div
+                            class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4"
+                        >
+                            <i
+                                class="fas fa-mosque text-purple-600 text-2xl"
+                            ></i>
+                        </div>
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">
+                            Ibadah
+                        </h4>
+                        <p class="text-gray-600">
+                            2 Masjid dan 6 Musholla tersebar di seluruh wilayah
+                            desa
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Berita Section -->
+        <section id="berita" class="py-12 sm:py-16 lg:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12 sm:mb-16">
+                    <h2
+                        class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 mb-3 sm:mb-4"
+                    >
+                        Berita Terkini
+                    </h2>
+                    <p
+                        class="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto"
+                    >
+                        Informasi terbaru seputar kegiatan dan perkembangan Desa
+                        Melati Agung
+                    </p>
+                </div>
+
+                <div
+                    class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"
+                >
+
+
+                    <a
+                        href="https://www.kompasiana.com/rafisyahhanif/68b7d8aded641553a35ea355/pendataan-umkm"
+                        target="_blank"
+                        class="block"
+                    >
+                        <article
+                            class="bg-white rounded-xl shadow-lg overflow-hidden card-hover hover:scale-[1.02] transition-transform"
+                        >
+                            <div class="h-48 relative overflow-hidden">
+                                <img
+                                    src="media/foto berita 1.jpg"
+                                    alt=""
+                                    class="absolute inset-0 w-full h-full object-cover"
+                                />
+                                <div class="absolute inset-0 bg-black/20"></div>
+                            </div>
+                            <div class="p-6">
+                                <h3
+                                    class="text-lg font-bold text-gray-800 mb-2"
+                                >
+                                   Kolaborasi Mahasiswa-Masyarakat: Pendataan UMKM Jadi Kunci Pengembangan Ekonomi Lokal
+
+
+                                </h3>
+                                <p class="text-gray-600">
+                                    Desa Melati Agung -- Mahasiswa Kuliah Kerja Nyata (KKN) melaksanakan program pendataan Usaha Mikro, Kecil, dan Menengah (UMKM) di Desa Melati Agung sebagai langkah awal dalam mendukung pengembangan ekonomi masyarakat setempat. Kegiatan ini bertujuan menghimpun data akurat mengenai jumlah pelaku usaha, jenis produk, serta tantangan yang dihadapi dalam menjalankan usaha.
+                                </p>
+                            </div>
+                        </article>
+                    </a>
+                    <a
+                        href="https://www.kompasiana.com/rafisyahhanif/68a4ac94c925c46bab3c2be2/semangat-merdeka-membara-di-desa-melati-agung-mahasiswa-kkn-unuha-dan-karang-taruna-citra-agung-gelarang-peringatan-hut-ri-ke-80"
+                        target="_blank"
+                        class="block"
+                    >
+                        <article
+                            class="bg-white rounded-xl shadow-lg overflow-hidden card-hover hover:scale-[1.02] transition-transform"
+                        >
+                            <div class="h-48 relative overflow-hidden">
+                                <img
+                                    src="media/foto berita 2.jpg"
+                                    alt=""
+                                    class="absolute inset-0 w-full h-full object-cover"
+                                />
+                                <div class="absolute inset-0 bg-black/20"></div>
+                            </div>
+                            <div class="p-6">
+                                <h3
+                                    class="text-lg font-bold text-gray-800 mb-2"
+                                >
+                                    SEMANGAT MERDEKA MEMBARA DI DESA MELATI
+                                    AGUNG : Mahasiswa KKN UNUHA dan Karang
+                                    Taruna Citra Agung Gelar Peringatan HUT RI
+                                    Ke-80
+                                </h3>
+                                <p class="text-gray-600">
+                                    Desa Melati Agung-  Semangat nasionalisme
+                                    dan cinta tanah air terpancar jelas dalam
+                                    peringatan Hari Ulang Tahun Kemerdekaan
+                                    Republik Indonesia ke-80 yang digelar di
+                                    Desa Melati Agung. Acara yang berlangsung
+                                    meriah ini merupakan hasil kolaborasi antara
+                                    mahasiswa Kuliah Kerja Nyata (KKN) dan
+                                    Karang Taruna Citra Agung setempat.
+                                </p>
+                            </div>
+                        </article>
+                    </a>
+                    <a
+                        href="https://www.kompasiana.com/rafisyahhanif/68a4ac94c925c46bab3c2be2/semangat-merdeka-membara-di-desa-melati-agung-mahasiswa-kkn-unuha-dan-karang-taruna-citra-agung-gelarang-peringatan-hut-ri-ke-80"
+                        target="_blank"
+                        class="block"
+                    >
+                        <article
+                            class="bg-white rounded-xl shadow-lg overflow-hidden card-hover hover:scale-[1.02] transition-transform"
+                        >
+                            <div class="h-48 relative overflow-hidden">
+                                <img
+                                    src="media/foto berita 3.jpg"
+                                    alt=""
+                                    class="absolute inset-0 w-full h-full object-cover"
+                                />
+                                <div class="absolute inset-0 bg-black/20"></div>
+                            </div>
+                            <div class="p-6">
+                                <h3
+                                    class="text-lg font-bold text-gray-800 mb-2"
+                                >
+                                    Kolaborasi Tiga Pilar : Mahasiswa KKN, PKK Dan Perangkat Desa Melati Agung Wujudkan Program Toga
+                                </h3>
+                                <p class="text-gray-600">
+                                    MELATI AGUNG - Kantor Desa Melati Agung menjadi pusat kegiatan pengembangan Tanaman Obat Keluarga (TOGA) yang melibatkan kolaborasi mahasiswa Kuliah Kerja Nyata (KKN), Ibu-ibu Pemberdayaan Kesejahteraan Keluarga (PKK), dan perangkat desa setempat, Minggu (24/8/2024).
+                                </p>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+
+                <div class="text-center mt-8 sm:mt-12">
+                    <button
+                        class="bg-gray-800 text-white px-6 sm:px-8 py-2.5 sm:py-3 rounded-full font-semibold hover:bg-gray-700 transition-colors text-sm sm:text-base"
+                    >
+                        Lihat Semua Berita
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- UMKM Section -->
+        <section id="umkm" class="py-12 sm:py-16 lg:py-20 bg-gray-50">
+            <div
+                class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 container-responsive"
+            >
+                <div class="text-center mb-12 sm:mb-16">
+                    <h2
+                        class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 mb-3 sm:mb-4 section-title"
+                    >
+                        UMKM Desa Melati Agung
+                    </h2>
+                    <p
+                        class="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto text-responsive"
+                    >
+                        Produk unggulan dan usaha mikro kecil menengah yang
+                        menjadi kebanggaan desa
+                    </p>
+                </div>
+
+                <!-- Statistik UMKM -->
+                <div
+                    class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 md:gap-6 mb-12 sm:mb-16"
+                >
+                    <div
+                        class="bg-white p-4 sm:p-6 rounded-xl shadow-lg text-center"
+                    >
+                        <div
+                            class="text-2xl sm:text-3xl font-bold text-blue-600 mb-1 sm:mb-2"
+                        >
+                            45
+                        </div>
+                        <div
+                            class="text-gray-600 text-xs sm:text-sm md:text-base"
+                        >
+                            Total UMKM
+                        </div>
+                    </div>
+                    <div
+                        class="bg-white p-4 sm:p-6 rounded-xl shadow-lg text-center"
+                    >
+                        <div
+                            class="text-2xl sm:text-3xl font-bold text-green-600 mb-1 sm:mb-2"
+                        >
+                            12
+                        </div>
+                        <div
+                            class="text-gray-600 text-xs sm:text-sm md:text-base"
+                        >
+                            Kategori Produk
+                        </div>
+                    </div>
+                    <div
+                        class="bg-white p-4 sm:p-6 rounded-xl shadow-lg text-center"
+                    >
+                        <div
+                            class="text-2xl sm:text-3xl font-bold text-purple-600 mb-1 sm:mb-2"
+                        >
+                            50
+                        </div>
+                        <div
+                            class="text-gray-600 text-xs sm:text-sm md:text-base"
+                        >
+                            Tenaga Kerja
+                        </div>
+                    </div>
+                    <div
+                        class="bg-white p-4 sm:p-6 rounded-xl shadow-lg text-center"
+                    >
+                        <div
+                            class="text-2xl sm:text-3xl font-bold text-orange-600 mb-1 sm:mb-2"
+                        >
+                            5
+                        </div>
+                        <div
+                            class="text-gray-600 text-xs sm:text-sm md:text-base"
+                        >
+                            UMKM Online
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk Unggulan -->
+                <div class="mb-12 sm:mb-16">
+                    <h3
+                        class="text-xl sm:text-2xl font-bold text-gray-800 mb-6 sm:mb-8 text-center"
+                    >
+                        Produk Unggulan
+                    </h3>
+                    <div
+                        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8"
+                    >
+<div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+  <div class="h-40 relative overflow-hidden">
+    <!-- Ganti SVG dengan Foto Produk -->
+    <img 
+      src="media/foto produk bolu karamel.jpg" 
+      alt="Bolu Karamel" 
+      class="absolute inset-0 w-full h-full object-cover"
+    />
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black bg-opacity-10"></div>
+  </div>
+  <div class="p-4 sm:p-6">
+    <h4 class="text-base sm:text-lg font-semibold text-gray-800 mb-2">
+      Bolu Karamel
+    </h4>
+    <p class="text-gray-600 text-xs sm:text-sm mb-3">
+      Menyediakan Berbagai macam kue kering dan basah
+    </p>
+    <div class="space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
+      <div class="flex items-center text-gray-600">
+        <i class="fas fa-user mr-2 text-orange-500 text-xs"></i>
+        <span>Pemilik: Ibu Saniah</span>
+      </div>
+      <div class="flex items-center text-gray-600">
+        <i class="fas fa-calendar mr-2 text-orange-500 text-xs"></i>
+        <span>Berdiri: 2019</span>
+      </div>
+      <div class="flex items-center text-gray-600">
+        <i class="fas fa-users mr-2 text-orange-500 text-xs"></i>
+        <span>Karyawan: 2 orang</span>
+      </div>
+    </div>
+    <div class="mt-3 sm:mt-4">
+      <button
+        onclick="showProductDetail('Bolu Karamel')"
+        class="w-full bg-orange-500 text-white py-2 px-4 rounded-lg hover:bg-orange-600 transition-colors text-xs sm:text-sm"
+      >
+        Lihat Detail Produk
+      </button>
+    </div>
+  </div>
+</div>
+
+
+                       <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+  <div class="h-40 relative overflow-hidden">
+    <!-- Ganti SVG dengan Foto Produk -->
+    <img 
+      src="media/foto produk kue nastar.jpg" 
+      alt="nastar" 
+      class="absolute inset-0 w-full h-full object-cover"
+    />
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black bg-opacity-10"></div>
+  </div>
+  <div class="p-4 sm:p-6">
+    <h4 class="text-base sm:text-lg font-semibold text-gray-800 mb-2">
+      Nastar Keju
+    </h4>
+    <p class="text-gray-600 text-xs sm:text-sm mb-3">
+      Keripik Keju dengan berbagai varian rasa: original, Nanas, keju, dan lain-lain
+    </p>
+    <div class="space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
+      <div class="flex items-center text-gray-600">
+        <i class="fas fa-user mr-2 text-orange-500 text-xs"></i>
+        <span>Pemilik: Ibu Saniah</span>
+      </div>
+      <div class="flex items-center text-gray-600">
+        <i class="fas fa-calendar mr-2 text-orange-500 text-xs"></i>
+        <span>Berdiri: 2019</span>
+      </div>
+      <div class="flex items-center text-gray-600">
+        <i class="fas fa-users mr-2 text-orange-500 text-xs"></i>
+        <span>Karyawan: 2 orang</span>
+      </div>
+    </div>
+    <div class="mt-3 sm:mt-4">
+      <button
+        onclick="showProductDetail('Nastar Keju')"
+        class="w-full bg-orange-500 text-white py-2 px-4 rounded-lg hover:bg-orange-600 transition-colors text-xs sm:text-sm"
+      >
+        Lihat Detail Produk
+      </button>
+    </div>
+  </div>
+</div>
+                       <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+  <div class="h-40 relative overflow-hidden">
+    <!-- Ganti SVG dengan Foto Produk -->
+    <img 
+      src="media/foto kue lapis.jpg" 
+      alt="lapis legit" 
+      class="absolute inset-0 w-full h-full object-cover"
+    />
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black bg-opacity-10"></div>
+  </div>
+  <div class="p-4 sm:p-6">
+    <h4 class="text-base sm:text-lg font-semibold text-gray-800 mb-2">
+      Lapis Legit
+    </h4>
+    <p class="text-gray-600 text-xs sm:text-sm mb-3">
+      Lapis Legit, Lapis Susu dan lainnya
+    </p>
+    <div class="space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
+      <div class="flex items-center text-gray-600">
+        <i class="fas fa-user mr-2 text-orange-500 text-xs"></i>
+        <span>Pemilik: Ibu Saniah</span>
+      </div>
+      <div class="flex items-center text-gray-600">
+        <i class="fas fa-calendar mr-2 text-orange-500 text-xs"></i>
+        <span>Berdiri: 2019</span>
+      </div>
+      <div class="flex items-center text-gray-600">
+        <i class="fas fa-users mr-2 text-orange-500 text-xs"></i>
+        <span>Karyawan: 2 orang</span>
+      </div>
+    </div>
+    <div class="mt-3 sm:mt-4">
+      <button
+        onclick="showProductDetail('Lapis Legit')"
+        class="w-full bg-orange-500 text-white py-2 px-4 rounded-lg hover:bg-orange-600 transition-colors text-xs sm:text-sm"
+      >
+        Lihat Detail Produk
+      </button>
+    </div>
+  </div>
+</div>
+                       <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+  <div class="h-40 relative overflow-hidden">
+    <!-- Ganti SVG dengan Foto Produk -->
+    <img 
+      src="media/foto kue sagon.jpeg" 
+      alt="Kue Sagon/ Kue Rangi" 
+      class="absolute inset-0 w-full h-full object-cover"
+    />
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black bg-opacity-10"></div>
+  </div>
+  <div class="p-4 sm:p-6">
+    <h4 class="text-base sm:text-lg font-semibold text-gray-800 mb-2">
+      Kue Sagon/ Kue Rangi
+    </h4>
+    <p class="text-gray-600 text-xs sm:text-sm mb-3">
+      Renyah, Gurih, Enak dan bikin Nagih
+    </p>
+    <div class="space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
+      <div class="flex items-center text-gray-600">
+        <i class="fas fa-user mr-2 text-orange-500 text-xs"></i>
+        <span>Pemilik: Ibu Saniah</span>
+      </div>
+      <div class="flex items-center text-gray-600">
+        <i class="fas fa-calendar mr-2 text-orange-500 text-xs"></i>
+        <span>Berdiri: 2019</span>
+      </div>
+      <div class="flex items-center text-gray-600">
+        <i class="fas fa-users mr-2 text-orange-500 text-xs"></i>
+        <span>Karyawan: 2 orang</span>
+      </div>
+    </div>
+    <div class="mt-3 sm:mt-4">
+      <button
+        onclick="showProductDetail('Kue sagon/ Kue Rangi')"
+        class="w-full bg-orange-500 text-white py-2 px-4 rounded-lg hover:bg-orange-600 transition-colors text-xs sm:text-sm"
+      >
+        Lihat Detail Produk
+      </button>
+    </div>
+  </div>
+</div>
+
+                    </div>
+                </div>
+
+                <div
+                    class="mt-12 sm:mt-16 bg-white rounded-xl shadow-lg p-6 sm:p-8"
+                >
+                  <div class="text-center mt-12">
+    <div class="text-center mt-12">
+    <h3 class="text-2xl font-bold mb-4">Alamat Kantor Desa Melati Agung</h3>
+    <p class="text-gray-600 mb-6">Jl. Raya Melati Agung, Kecamatan Semendawai Timur, Kabupaten OKU Timur</p>
+
+    <!-- Google Maps Embed dengan Link -->
+    <div class="relative w-full max-w-3xl mx-auto rounded-xl overflow-hidden shadow-lg border border-gray-200">
+        <!-- Peta -->
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.123456789!2d110.123456!3d-7.123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a123456789abc%3A0x123456789abcdef!2sKantor%20Desa%20Melati%20Agung!5e0!3m2!1sid!2sid!4v1693456789012!5m2!1sid!2sid" 
+            width="100%" 
+            height="400" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+
+        <!-- Layer transparan untuk klik -->
+        <a href="https://maps.app.goo.gl/49GGqnFJPB4JbFMY7" target="_blank" 
+           class="absolute inset-0" 
+           aria-label="Lihat di Google Maps">
+        </a>
+    </div>
+</div>
+</div>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-white">
+            <!-- Main Footer -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+                <div
+                    class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8"
+                >
+                    <!-- Desa Info -->
+                    <div class="sm:col-span-2 lg:col-span-1">
+                        <div class="flex items-center mb-3 sm:mb-4">
+                            <!-- Logo Desa di Footer -->
+                            <div class="w-16 h-16 mx-auto mb-4">
+            <img 
+                src="media/logo pemkab okut putih.png"  
+                class="w-full h-full object-contain"
+            />
+        </div>
+                            <h3 class="text-lg sm:text-xl font-bold">
+                                Desa Melati Agung
+                            </h3>
+                        </div>
+                        <p
+                            class="text-gray-300 mb-3 sm:mb-4 text-sm sm:text-base"
+                        >
+                            Desa yang asri, maju, dan sejahtera dengan potensi
+                            alam yang melimpah dan masyarakat yang gotong
+                            royong.
+                        </p>
+
+                        <!-- Social Media -->
+                        <div class="flex space-x-3 sm:space-x-4">
+                            <a
+                                href="#"
+                                class="w-8 h-8 sm:w-10 sm:h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors"
+                            >
+                                <i
+                                    class="fab fa-facebook-f text-xs sm:text-sm"
+                                ></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="w-8 h-8 sm:w-10 sm:h-10 bg-blue-400 rounded-full flex items-center justify-center hover:bg-blue-500 transition-colors"
+                            >
+                                <i
+                                    class="fab fa-twitter text-xs sm:text-sm"
+                                ></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="w-8 h-8 sm:w-10 sm:h-10 bg-pink-600 rounded-full flex items-center justify-center hover:bg-pink-700 transition-colors"
+                            >
+                                <i
+                                    class="fab fa-instagram text-xs sm:text-sm"
+                                ></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="w-8 h-8 sm:w-10 sm:h-10 bg-green-600 rounded-full flex items-center justify-center hover:bg-green-700 transition-colors"
+                            >
+                                <i
+                                    class="fab fa-whatsapp text-xs sm:text-sm"
+                                ></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="w-8 h-8 sm:w-10 sm:h-10 bg-red-600 rounded-full flex items-center justify-center hover:bg-red-700 transition-colors"
+                            >
+                                <i
+                                    class="fab fa-youtube text-xs sm:text-sm"
+                                ></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Menu Utama</h4>
+                        <ul class="space-y-2">
+                            <li>
+                                <a
+                                    href="#home"
+                                    class="text-gray-300 hover:text-white transition-colors footer-link"
+                                    >Beranda</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#profil"
+                                    class="text-gray-300 hover:text-white transition-colors footer-link"
+                                    >Profil Desa</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#berita"
+                                    class="text-gray-300 hover:text-white transition-colors footer-link"
+                                    >Berita</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#umkm"
+                                    class="text-gray-300 hover:text-white transition-colors footer-link"
+                                    >UMKM</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#perangkat-lengkap"
+                                    class="text-gray-300 hover:text-white transition-colors footer-link"
+                                    >Perangkat Desa</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Layanan -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Layanan Desa</h4>
+                        <ul class="space-y-2">
+                            <li>
+                                <a
+                                    href="#"
+                                    class="text-gray-300 hover:text-white transition-colors"
+                                    >Surat Keterangan</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#"
+                                    class="text-gray-300 hover:text-white transition-colors"
+                                    >Kartu Keluarga</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#"
+                                    class="text-gray-300 hover:text-white transition-colors"
+                                    >Surat Domisili</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#"
+                                    class="text-gray-300 hover:text-white transition-colors"
+                                    >Surat Usaha</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#"
+                                    class="text-gray-300 hover:text-white transition-colors"
+                                    >Bantuan Sosial</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Kontak -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Kontak Kami</h4>
+                        <div class="space-y-3">
+                            <div class="flex items-start">
+                                <i
+                                    class="fas fa-map-marker-alt text-green-400 mr-3 mt-1"
+                                ></i>
+                                <div>
+                                    <p class="text-gray-300">
+                                        Jl. Raya Melati Agung
+                                    </p>
+                                    <p class="text-gray-300">
+                                        Kec. Semendawai Timur, Kab. OKU Timur
+                                    </p>
+                                    <p class="text-gray-300">
+                                        Sumatera Selatan
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center">
+                                <i class="fas fa-phone text-green-400 mr-3"></i>
+                                <p class="text-gray-300">(021) 1234-5678</p>
+                            </div>
+
+                            <div class="flex items-center">
+                                <i
+                                    class="fas fa-envelope text-green-400 mr-3"
+                                ></i>
+                                <p class="text-gray-300">
+                                    info@melatiagung.desa.id
+                                </p>
+                            </div>
+
+                            <div class="flex items-center">
+                                <i class="fas fa-clock text-green-400 mr-3"></i>
+                                <div>
+                                    <p class="text-gray-300">
+                                        Senin - Jumat: 08:00 - 16:00
+                                    </p>
+                                    <p class="text-gray-300">
+                                        Sabtu: 08:00 - 12:00
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics Footer -->
+            <div class="border-t border-gray-700">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                    <div class="grid md:grid-cols-4 gap-6 text-center">
+                        <div>
+                            <div class="text-2xl font-bold text-green-400 mb-1">
+                                1.586
+                            </div>
+                            <div class="text-gray-300 text-sm">
+                                Total Penduduk
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-blue-400 mb-1">
+                                489
+                            </div>
+                            <div class="text-gray-300 text-sm">
+                                Kepala Keluarga
+                            </div>
+                        </div>
+                        <div>
+                            <div
+                                class="text-2xl font-bold text-purple-400 mb-1"
+                            >
+                                22
+                            </div>
+                            <div class="text-gray-300 text-sm">UMKM Aktif</div>
+                        </div>
+                        <div>
+                            <div
+                                class="text-2xl font-bold text-orange-400 mb-1"
+                            >
+                                13
+                            </div>
+                            <div class="text-gray-300 text-sm">
+                                Km² Luas Wilayah
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="border-t border-gray-700 bg-gray-900">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+                    <div class="md:flex md:items-center md:justify-between">
+                        <div class="text-center md:text-left">
+                            <p class="text-gray-400 text-sm">
+                                © 2025 RLH-KKN32-UNUHA-MELATI AGUNG. Seluruh hak
+                                cipta dilindungi undang-undang.
+                            </p>
+                        </div>
+
+                        <div
+                            class="mt-4 md:mt-0 flex justify-center md:justify-end space-x-6"
+                        >
+                            <a
+                                href="#"
+                                class="text-gray-400 hover:text-white text-sm transition-colors"
+                                >Kebijakan Privasi</a
+                            >
+                            <a
+                                href="#"
+                                class="text-gray-400 hover:text-white text-sm transition-colors"
+                                >Syarat & Ketentuan</a
+                            >
+                            <a
+                                href="#"
+                                class="text-gray-400 hover:text-white text-sm transition-colors"
+                                >Peta Situs</a
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Developer Credit -->
+                    <div class="mt-4 pt-4 border-t border-gray-800 text-center">
+                        <p class="text-gray-500 text-xs">
+                            Dikembangkan dengan ❤️ oleh RLH-KKN32-UNUHA- MELATI AGUNG |
+                            <span class="text-green-400"
+                                >Powered by RLH-KKN32-UNUHA-MELATI AGUNG</span
+                            >
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Back to Top Button -->
+        <button
+            id="back-to-top"
+            class="fixed bottom-6 right-6 bg-green-600 text-white p-3 rounded-full shadow-lg hover:bg-green-700 transition-all duration-300 opacity-0 invisible"
+        >
+            <i class="fas fa-chevron-up"></i>
+        </button>
+        <script>
+            let currentSlide = 0;
+            const totalSlides = 5;
+            let slideInterval;
+
+            // Photo slider functionality
+            function showSlide(index) {
+                const container = document.querySelector(".photo-container");
+                const dots = document.querySelectorAll(".photo-dot");
+                const progressBar = document.getElementById("gallery-progress");
+
+                currentSlide = index;
+                container.style.transform = `translateX(-${
+                    currentSlide * 100
+                }%)`;
+
+                // Update progress bar
+                if (progressBar) {
+                    progressBar.style.width = `${
+                        ((currentSlide + 1) / totalSlides) * 100
+                    }%`;
+                }
+
+                // Update dots
+                dots.forEach((dot, i) => {
+                    if (i === currentSlide) {
+                        dot.classList.add("bg-white", "scale-125");
+                        dot.classList.remove("bg-white/50");
+                    } else {
+                        dot.classList.add("bg-white/50");
+                        dot.classList.remove("bg-white", "scale-125");
+                    }
+                });
+            }
+
+            function nextSlide() {
+                currentSlide = (currentSlide + 1) % totalSlides;
+                showSlide(currentSlide);
+            }
+
+            function prevSlide() {
+                currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+                showSlide(currentSlide);
+            }
+
+            function startSlideshow() {
+                slideInterval = setInterval(nextSlide, 5000);
+            }
+
+            function stopSlideshow() {
+                clearInterval(slideInterval);
+            }
+
+            // Initialize slideshow
+            document.addEventListener("DOMContentLoaded", function () {
+                showSlide(0);
+                startSlideshow();
+
+                // Dot navigation
+                document
+                    .querySelectorAll(".photo-dot")
+                    .forEach((dot, index) => {
+                        dot.addEventListener("click", () => {
+                            stopSlideshow();
+                            showSlide(index);
+                            setTimeout(startSlideshow, 3000);
+                        });
+                    });
+                // Arrow navigation
+                document
+                    .querySelector(".photo-next")
+                    .addEventListener("click", () => {
+                        stopSlideshow();
+                        nextSlide();
+                        setTimeout(startSlideshow, 3000);
+                    });
+
+                document
+                    .querySelector(".photo-prev")
+                    .addEventListener("click", () => {
+                        stopSlideshow();
+                        prevSlide();
+                        setTimeout(startSlideshow, 3000);
+                    });
+
+                // Pause on hover
+                const slider = document.querySelector(".photo-slider");
+                slider.addEventListener("mouseenter", stopSlideshow);
+                slider.addEventListener("mouseleave", startSlideshow);
+            });
+
+            // Navigation functionality
+            function navigateToSection(sectionId) {
+                // Hide all sections
+                const sections = ["home", "profil", "berita", "umkm"];
+                sections.forEach((id) => {
+                    const element = document.getElementById(id);
+                    if (element) {
+                        element.classList.add("hidden");
+                    }
+                });
+
+                // Show target section
+                const targetSection = document.getElementById(sectionId);
+                if (targetSection) {
+                    targetSection.classList.remove("hidden");
+                    targetSection.scrollIntoView({ behavior: "smooth" });
+                }
+            }
+
+            // Show article function
+            function showArticle(articleId) {
+                navigateToSection(articleId);
+            }
+
+            // Show product detail function
+            function showProductDetail(productId) {
+                navigateToSection(productId);
+            }
+
+            // Mobile menu toggle
+            document
+                .getElementById("mobile-menu-btn")
+                .addEventListener("click", function () {
+                    const mobileMenu = document.getElementById("mobile-menu");
+                    mobileMenu.classList.toggle("hidden");
+                });
+
+            // Navigation link handlers
+            document
+                .querySelectorAll(".nav-link, .mobile-nav-link, .footer-link")
+                .forEach((link) => {
+                    link.addEventListener("click", function (e) {
+                        e.preventDefault();
+                        const targetId = this.getAttribute("href").substring(1);
+                        navigateToSection(targetId);
+
+                        // Close mobile menu if open
+                        document
+                            .getElementById("mobile-menu")
+                            .classList.add("hidden");
+                    });
+                });
+
+            // Navbar scroll effect
+            window.addEventListener("scroll", function () {
+                const navbar = document.getElementById("navbar");
+                const backToTop = document.getElementById("back-to-top");
+
+                if (window.scrollY > 50) {
+                    navbar.classList.add("navbar-scroll");
+                } else {
+                    navbar.classList.remove("navbar-scroll");
+                }
+
+                // Back to top button visibility
+                if (window.scrollY > 300) {
+                    backToTop.classList.remove("opacity-0", "invisible");
+                    backToTop.classList.add("opacity-100", "visible");
+                } else {
+                    backToTop.classList.add("opacity-0", "invisible");
+                    backToTop.classList.remove("opacity-100", "visible");
+                }
+            });
+
+            // Back to top functionality
+            document
+                .getElementById("back-to-top")
+                .addEventListener("click", function () {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth",
+                    });
+                });
+        </script>
+        <script>
+            (function () {
+                function c() {
+                    var b = a.contentDocument || a.contentWindow.document;
+                    if (b) {
+                        var d = b.createElement("script");
+                        d.innerHTML =
+                            "window.__CF$cv$params={r:'979b390190434068',t:'MTc1Njk2NTE2Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";
+                        b.getElementsByTagName("head")[0].appendChild(d);
+                    }
+                }
+                if (document.body) {
+                    var a = document.createElement("iframe");
+                    a.height = 1;
+                    a.width = 1;
+                    a.style.position = "absolute";
+                    a.style.top = 0;
+                    a.style.left = 0;
+                    a.style.border = "none";
+                    a.style.visibility = "hidden";
+                    document.body.appendChild(a);
+                    if ("loading" !== document.readyState) c();
+                    else if (window.addEventListener)
+                        document.addEventListener("DOMContentLoaded", c);
+                    else {
+                        var e = document.onreadystatechange || function () {};
+                        document.onreadystatechange = function (b) {
+                            e(b);
+                            "loading" !== document.readyState &&
+                                ((document.onreadystatechange = e), c());
+                        };
+                    }
+                }
+            })();
+        </script>
+    </body>
+</html>
